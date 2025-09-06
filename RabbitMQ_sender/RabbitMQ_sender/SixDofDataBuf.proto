@@ -1,0 +1,31 @@
+﻿syntax = "proto3";
+
+message Location
+{
+	double Latitude = 1;
+	double Longitiude = 2;
+	double Elevation = 3;
+}
+
+message Orientation
+{
+	double pitch = 4;
+	double roll = 5;
+	double yaw = 6;
+}
+
+message DetailedTime
+{
+	int32 Year = 7;
+	int32 Month = 8;
+	int32 Day = 9;
+	int32 Seconds = 10;
+	double Milliseconds  = 11;
+}
+
+message SixDof
+{
+	Location location = 12;
+	Orientation orientation = 13;
+	DetailedTime time = 14;
+}
